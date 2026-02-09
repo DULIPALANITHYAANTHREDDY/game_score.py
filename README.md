@@ -5,4 +5,4 @@ avg=score/games
 print(f"Player : {name}")
 print(f"Games Played: {games}")
 print(f"Total Score: {score}")
-print(f"Average Score: {avg}")
+print(f"Average Score: {avg}"
